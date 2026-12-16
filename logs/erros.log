@@ -1,3 +1,5 @@
 [2026-12-11 14:55:11] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES) em /Applications/MAMP/htdocs/safegate/includes/db.php:12
 [2026-12-11 14:55:21] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES) em /Applications/MAMP/htdocs/safegate/includes/db.php:12
 [2026-12-11 16:04:23] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: YES) em /Applications/MAMP/htdocs/saw/public_html/safegate/includes/db.php:12
+[2026-12-16 11:36:50] PDOException: SQLSTATE[HY000] [1049] Unknown database 'safegate' em /Users/jorgesilva/TrabalhosSchool/Segurança em Aplicações Web/Avaliacao/SafeGate/includes/db.php:12
+[2026-12-16 11:42:59] PDOException: SQLSTATE[HY000] [1049] Unknown database 'safegate' em /Applications/MAMP/htdocs/SafeGate/includes/db.php:12
